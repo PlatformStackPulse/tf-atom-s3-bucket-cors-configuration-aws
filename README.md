@@ -51,7 +51,7 @@ Configures Cross-Origin Resource Sharing (CORS) rules for an S3 bucket. Allows w
 
 ```hcl
 module "bucket_cors" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-s3-bucket-cors-configuration-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-s3-bucket-cors-configuration-aws.git?ref=v1.1.0"
 
   # tf-label context (namespace / stage / name ...) — required for id + tags
   context = module.this.context
